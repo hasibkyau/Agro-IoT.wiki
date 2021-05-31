@@ -12,3 +12,4 @@ Keywords: IoT; sensors; monitoring station; ESP32, end devices.
 
 ![](https://github.com/GitHopperX/Agro-IoT/blob/hasib/Web_plugin/20210531_222314.jpg)
 ![](https://github.com/GitHopperX/Agro-IoT/blob/hasib/Web_plugin/IDE2.png)
+https://github.com/GitHopperX/Agro-IoT/blob/main/20210531_222337.jpg
