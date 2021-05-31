@@ -11,3 +11,4 @@ Technology can make this work easier for people using some sensors and microcont
 Keywords: IoT; sensors; monitoring station; ESP32, end devices.
 
 ![](https://github.com/GitHopperX/Agro-IoT/blob/hasib/Web_plugin/20210531_222314.jpg)
+![](https://github.com/GitHopperX/Agro-IoT/blob/hasib/Web_plugin/IDE2.png)
