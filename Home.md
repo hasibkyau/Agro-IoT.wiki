@@ -1,5 +1,7 @@
 Welcome to the Agro-IoT wiki!
 
+![](https://github.com/GitHopperX/Agro-IoT/blob/hasib/Web_plugin/20210531_222314.jpg)
+
 Cost Effective IoT based Autonomous Mushroom Farming
 Abstract:
 Agriculture sectors in Bangladesh play an Important role in overall economic development. This agriculture sector contributes 14.74 percent of the country’s GDP. More than 87 percent of people in rural households rely on agriculture.
